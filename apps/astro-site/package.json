@@ -17,17 +17,17 @@
     "format": "prettier --write ."
   },
   "dependencies": {
-    "@astrojs/sitemap": "^3.7.2",
+    "@astrojs/sitemap": "^3.7.3",
     "@playform/compress": "^0.2.3",
     "aos": "^2.3.4",
-    "astro": "^5.18.1",
+    "astro": "^5.18.2",
     "astro-compress": "^2.4.1",
     "astro-seo": "^1.1.0",
     "frappe-gantt": "^1.2.2",
     "sharp": "^0.34.5"
   },
   "devDependencies": {
-    "@astrojs/check": "^0.9.8",
+    "@astrojs/check": "^0.9.9",
     "@eslint/js": "^10.0.1",
     "eslint": "^10.2.0",
     "eslint-plugin-astro": "^1.7.0",
